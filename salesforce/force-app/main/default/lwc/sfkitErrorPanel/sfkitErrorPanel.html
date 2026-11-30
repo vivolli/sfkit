@@ -1,0 +1,11 @@
+<template>
+    <template lwc:if={hasError}>
+        <div class="slds-notify slds-notify_alert slds-alert_error" role="alert">
+            <span class="slds-assistive-text">Erro</span>
+            <h2 class="slds-text-heading_small">{message}</h2>
+            <template lwc:if={details}>
+                <p class="slds-m-left_small slds-text-body_small">{details}</p>
+            </template>
+        </div>
+    </template>
+</template>

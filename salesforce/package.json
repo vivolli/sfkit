@@ -1,0 +1,6 @@
+{
+  "name": "sfkit-salesforce",
+  "private": true,
+  "scripts": { "test": "sfdx-lwc-jest" },
+  "devDependencies": { "@salesforce/sfdx-lwc-jest": "^7.0.1" }
+}

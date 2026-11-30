@@ -1,0 +1,18 @@
+# PHP
+php/vendor/
+php/composer.lock
+php/.phpunit.cache/
+# Node / LWC
+salesforce/node_modules/
+salesforce/package-lock.json
+# Salesforce CLI
+.sf/
+.sfdx/
+# Segredos: NUNCA versionar
+.env
+*.pem
+*.key
+# SO / editor
+.DS_Store
+.idea/
+.vscode/

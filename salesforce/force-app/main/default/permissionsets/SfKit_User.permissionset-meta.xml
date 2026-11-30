@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Permite usar componentes LWC que falam com o PHP (SfKitGateway). Atribua a quem usa a UI.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>SfKit User</label>
+    <classAccesses>
+        <apexClass>SfKitGateway</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+</PermissionSet>

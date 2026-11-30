@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Para o usuário de integração do PHP: permite chamar /sfkit/v1/* (SfKitInbound). Adicione também suas classes SfKitHandler.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>SfKit Integration</label>
+    <classAccesses>
+        <apexClass>SfKitInbound</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+</PermissionSet>

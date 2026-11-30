@@ -1,0 +1,15 @@
+<template>
+    <lightning-card title="Pedidos (vindos do PHP)" icon-name="standard:orders">
+        <div slot="actions">
+            <lightning-button label="Atualizar" onclick={load} disabled={loading}></lightning-button>
+            <lightning-button variant="brand" label="Novo pedido" class="slds-m-left_x-small" onclick={handleCreate} disabled={loading}></lightning-button>
+        </div>
+        <div class="slds-p-horizontal_medium">
+            <c-sfkit-error-panel error={error}></c-sfkit-error-panel>
+            <template lwc:if={loading}>
+                <lightning-spinner alternative-text="Carregando" size="small"></lightning-spinner>
+            </template>
+            <lightning-datatable key-field="id" data={orders} columns={columns} hide-checkbox-column></lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

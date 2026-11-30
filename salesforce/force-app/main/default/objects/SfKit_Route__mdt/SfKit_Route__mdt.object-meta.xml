@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Rotas do PHP que o LWC pode chamar via SfKitGateway (lista de permissão).</description>
+    <label>SfKit Route</label>
+    <pluralLabel>SfKit Routes</pluralLabel>
+    <visibility>Public</visibility>
+</CustomObject>
